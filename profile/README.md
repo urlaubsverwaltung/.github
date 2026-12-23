@@ -33,7 +33,7 @@ We help teams manage **leave requests**, **sick notes**, **overtime** and **work
 Skip the setup and **use focus:shift in the cloud**. We host it in an ISO 27001-certified data center in Germany, with encrypted connections and backups, so there are no servers for you to maintain and you always run the latest version.
 
 * **[Start your free 30-day trial](https://registry.apps.urlaubsverwaltung.cloud/registration)**
-* **Try the live demo** without signing up, as [user](https://urlaubsverwaltung.demo.urlaubsverwaltung.cloud/oauth2/authorization/oidc?login_hint=user), [boss](https://urlaubsverwaltung.demo.urlaubsverwaltung.cloud/oauth2/authorization/oidc?login_hint=boss) or [office](https://urlaubsverwaltung.demo.urlaubsverwaltung.cloud/oauth2/authorization/oidc?login_hint=office)
+* **Try the live demo** without signing up, as [user](https://urlaubsverwaltung.demo.urlaubsverwaltung.cloud/oauth2/authorization/demo?login_hint=user), [boss](https://urlaubsverwaltung.demo.urlaubsverwaltung.cloud/oauth2/authorization/demo?login_hint=boss) or [office](https://urlaubsverwaltung.demo.urlaubsverwaltung.cloud/oauth2/authorization/demo?login_hint=office)
 * See the [pricing](https://focus-shift.de/software/#preis) or [book a personal demo](https://focus-shift.de/demo/#termin-vereinbaren)
 
 
